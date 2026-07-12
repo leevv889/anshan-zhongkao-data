@@ -1,0 +1,25 @@
+{
+  "student": "�����û�",
+  "grade": "���꼶",
+  "subject": "physics",
+  "source": "zhongkao-coach-v3.0-physics",
+  "date": "2026-07-12",
+  "timestamp": "2026-07-12T04:48:47.770Z",
+  "score": 8,
+  "pct": 57,
+  "elapsedSeconds": 420,
+  "results": [
+    {
+      "id": 1,
+      "topic": "������",
+      "difficulty": "easy",
+      "type": "choice",
+      "studentAnswer": "A",
+      "correctAnswer": "B",
+      "isCorrect": false
+    }
+  ],
+  "weakTopics": {
+    "������": 1
+  }
+}
